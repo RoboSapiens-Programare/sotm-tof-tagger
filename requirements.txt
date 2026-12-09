@@ -1,0 +1,5 @@
+thinker
+pillow
+tagger
+opencv-python
+numpy
