@@ -200,3 +200,11 @@ $$
 * **Day 5:** Implement **session auto-save** and **JSON export** in the exact `[{"distance": x, "tof": y}]` schema, then test on a sample clip.
 
 * **Days 6–7:** Fix edge cases (re-marking already-saved shots, invalid FPS input, end-of-video bounds, skipped/deleted shots) and hand over the working repo.
+## 7. Adding requirements
+1. **Creating a file named "requirements", with the extension ".txt"**
+2. **Writing the packages that we use:**
+   
+     We verify what packages we used in the code. After that, we search the packages that are not preintalled with python 3. Then, write them in the text file.
+4. **Saving the file on github:**
+
+     Commit it and then push it on github.
